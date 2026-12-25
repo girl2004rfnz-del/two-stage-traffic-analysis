@@ -38,7 +38,12 @@
 ## Стек
 Python, FastAPI, LightGBM, LSTM, XGBoost, scikit-learn / PyTorch (указать используемое), Streamlit (интерфейс для демонстрации).
 
-## Запуск
-```bash
-pip install -r requirements.txt
-streamlit run main.py
+## Практическая реализация программного интерфейса
+Сценарий 1 (Угроза): 
+Успешное детектирование статистических аномалий 
+<img width="927" height="556" alt="image" src="https://github.com/user-attachments/assets/147801db-31ee-4585-a665-0e1fa49d51f7" />
+
+Сценарий 2 (Легитимный трафик): 
+Пропуск трафика и его успешная классификация на прикладном уровне (Коммуникации / VoIP).
+<img width="908" height="556" alt="image" src="https://github.com/user-attachments/assets/aa9c8f7d-73fe-4bb0-a47c-e5d6ccb6e513" />
+
